@@ -1,5 +1,5 @@
 ### Diagramme de flux
-![Diagramme de flux](images/Diagramme_de_flux.svg)
+![Diagramme de flux](images/Diagramme_de_flux.jpg)
 ### Fonctionnement en détail
 
 1. Le programme demande à l'utilisateur son pseudo.
