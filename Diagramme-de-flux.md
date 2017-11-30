@@ -1,5 +1,5 @@
 ### Diagramme de flux
-![Diagramme de flux](https://github.com/StephaneOguey/Ratio_Counter/blob/doc/doc/flux.svg)
+![Diagramme de flux](https://github.com/StephaneOguey/Ratio_Counter/blob/doc/doc/flux.jpg)
 ### Fonctionnement en détail
 
 1. Le programme demande à l'utilisateur son pseudo.
