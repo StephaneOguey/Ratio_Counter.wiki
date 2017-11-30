@@ -15,6 +15,7 @@
 ***
 ### Jeudi :
 **_13h10-15h25 : Analyse_**
+
 **13h10-15h25 : Fin analyse et debut de codage de la page d'accueil**
 ***
 ***
@@ -22,16 +23,19 @@
 ## **Semaine 2 du _27 nov au 03 dec_ :**
 ***
 ### Mardi :
-**_13H10-16h25 : Recherche d'un projet_**
-**13H10-16h25 : Recherche d'un projet**
+**_13h10-16h25 : Recherche d'un projet_**
+
+**13h10-16h25 : Recherche d'un projet**
 ***
 ### Mercredi :
 **_8h10-11h30_ : Analyse_**
+
 **8h10-11h30 : Analyse**
 ***
 ### Jeudi :
 **_13h10-15h25 : Fin Analyse ; Conseption_**
-**13h10-15h25 :**
+
+**13h10-15h25 :Fin Analyse**
 ***
 ***
 
@@ -39,15 +43,18 @@
 ## **Semaine 3 du _04 au 10 nov_ :**
 ***
 ### Mardi :
-**_13H10-16h25 : Développement_**
-**13H10-16h25 :**
+**_13h10-16h25 : Développement_**
+
+**13h10-16h25 :**
 ***
 ### Mercredi :
 **_8h10-11h30 : Développement_**
+
 **8h10-11h30 :**
 ***
 ### Jeudi :
 **_13h10-15h25 : Développement_**
+
 **13h10-15h25 :**
 ***
 ***
@@ -56,11 +63,13 @@
 ## **Semaine 4 du _11 au 17 nov_ :**
 ***
 ### Mardi :
-**_13H10-16h25 : Rédaction Rapport_**
-**13H10-16h25 :**
+**_13h10-16h25 : Rédaction Rapport_**
+
+**13h10-16h25 :**
 ***
 ### Mercredi :
 **_8h10-11h30 : Rédaction Rapport_**
+
 **8h10-11h30 :**
 ***
 ***
