@@ -10,7 +10,7 @@ La fin de l'analyse a été réalisée. La maquette a été conçue.
 Le début du codage a été fait.
 ***
 ## **28.11.2017**
-Ce jour-là, il a été décidé d'abandonner le projet de "copie" du site. Une recherche a été effectuée sur une idée de nouveau projet. L'idée de créer un programme qui calcul le ratio de Kill / Mort et Manche Gagnée / Manche Perdue a été retenue. L'analyse de ce projet a été commencé et un cahier des charges a été fait.
+Ce jour-là, il a été décidé d'abandonner le projet de "copie" du site car il n'y avait pas assez de temps à diposition pour pouvoir faire quelle chose de correct. Une recherche a été effectuée sur une idée de nouveau projet. L'idée de créer un programme qui calcul le ratio de Kill / Mort et Manche Gagnée / Manche Perdue a été retenue. L'analyse de ce projet a été commencé et un cahier des charges a été fait.
 L'analyse a été commencée. La maquette a été faite, ainsi que le diagramme de flux. Le cahier des charges a été commencé.
 ***
 ## **29.11.2017**
