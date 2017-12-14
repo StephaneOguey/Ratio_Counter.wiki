@@ -60,7 +60,7 @@ _8h10-11h30 : Développement_
 ### Jeudi :
 _13h10-15h25 : Développement_
 
-**13h10-15h25 : Phase de test**
+**13h10-15h25 : Phase de test et début du code**
 ***
 ***
 
@@ -70,11 +70,15 @@ _13h10-15h25 : Développement_
 ### Mardi :
 _13h10-16h25 : Rédaction Rapport_
 
-**13h10-16h25 : **
+**13h10-16h25 : Suite du codage**
 ***
 ### Mercredi :
 _8h10-11h30 : Rédaction Rapport_
 
-**8h10-11h30 : **
+**8h10-11h30 : Suite et fin du codage et ajoute de choses graphiques**
 ***
+### Jeudi :
+_13h10-15h25 : Rédaction Rapport_
+
+**13h10-15h25 : Début rédaction rapport**
 ***
